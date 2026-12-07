@@ -1,0 +1,13 @@
+{
+  "name": "huaxin-api",
+  "version": "3.2.0",
+  "private": true,
+  "description": "華新 下單易 API + Web",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
